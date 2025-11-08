@@ -1,0 +1,16 @@
+2025-09-18 07:15:32 INFO  com.example.demo.Application - Starting Application using Java 17.0.8 with PID 13432 (E:\Pavan_workspace\01-Sb-Logging-App\target\classes started by LENOVO in E:\Pavan_workspace\01-Sb-Logging-App)
+2025-09-18 07:15:32 INFO  com.example.demo.Application - No active profile set, falling back to 1 default profile: "default"
+2025-09-18 07:15:36 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 9098 (http)
+2025-09-18 07:15:36 INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-9098"]
+2025-09-18 07:15:36 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-09-18 07:15:36 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.44]
+2025-09-18 07:15:36 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2025-09-18 07:15:36 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3244 ms
+2025-09-18 07:15:37 INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-9098"]
+2025-09-18 07:15:37 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 9098 (http) with context path '/'
+2025-09-18 07:15:37 INFO  com.example.demo.Application - Started Application in 6.418 seconds (process running for 10.153)
+2025-09-18 07:59:37 INFO  o.s.b.a.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin - Application shutdown requested.
+2025-09-18 07:59:37 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-18 07:59:37 INFO  o.a.coyote.http11.Http11NioProtocol - Pausing ProtocolHandler ["http-nio-9098"]
+2025-09-18 07:59:38 INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-09-18 07:59:38 INFO  o.a.coyote.http11.Http11NioProtocol - Stopping ProtocolHandler ["http-nio-9098"]

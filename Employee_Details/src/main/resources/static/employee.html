@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employee Search</title>
+  <style>
+    body { font-family: Arial; margin: 30px; }
+    table { border-collapse: collapse; width: 100%; margin-top: 20px; }
+    th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+    th { background: #007bff; color: white; }
+  </style>
+</head>
+<body>
+  <h2>Search Employee Details</h2>
+  <input type="text" id="empId" placeholder="Enter Employee ID">
+  <button onclick="fetchEmployee()">Search</button>
+
+  <table id="resultTable" style="display:none;">
+    <thead>
+      <tr>
+        <th>Name</th><th>Salary</th><th>Department</th><th>Dept Location</th>
+        <th>Address</th><th>Joining Date</th><th>Basic Pay</th><th>Nearest Station</th>
+      </tr>
+    </thead>
+    <tbody id="empData"></tbody>
+  </table>
+
+  <script>
+    function fetchEmployee() {
+      const empId = document.getElementById("empId").value;
+	  fetch(`http://localhost:8080/pavan/fetchEmployee/${empId}`)
+
+      .then(response => response.json())
+        .then(data => {
+          const table = document.getElementById("resultTable");
+          const tbody = document.getElementById("empData");
+          tbody.innerHTML = "";
+          table.style.display = "block";
+
+          const row = `
+            <tr>
+              <td>${data.empName}</td>
+              <td>${data.salary}</td>
+              <td>${data.deptName}</td>
+              <td>${data.location}</td>
+              <td>${data.address}</td>
+              <td>${data.joiningDate}</td>
+              <td>${data.basicPay}</td>
+              <td>${data.nearestRailwayStation}</td>
+            </tr>`;
+          tbody.innerHTML = row;
+        })
+        .catch(err => alert("No data found or error occurred"));
+    }
+  </script>
+</body>
+</html>
